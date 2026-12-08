@@ -84,10 +84,7 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 lg:pt-14 lg:pb-16 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
-            <p className="text-xs font-medium text-[#155E3D] tracking-wide">
-              SIH26234 · Object-Oriented Modelling Mini Project
-            </p>
-            <h1 className="mt-3 font-display text-3xl sm:text-4xl lg:text-[2.85rem] font-bold tracking-tight text-[#14221B] leading-[1.12] [text-wrap:balance]">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.85rem] font-bold tracking-tight text-[#14221B] leading-[1.12] [text-wrap:balance]">
               AI-Based Smart Food Waste Management &amp; Redistribution System
             </h1>
             <p className="mt-5 text-base sm:text-[17px] text-[#44544C] leading-relaxed max-w-xl">
@@ -514,7 +511,7 @@ export const HomePage: React.FC = () => {
             <BrandMark className="w-5 h-5" />
             <span className="font-medium text-[#14221B]">AnnapurnaGrid</span>
             <span aria-hidden="true">·</span>
-            <span>SIH26234 Smart Food Waste Management System</span>
+            <span>Smart Food Waste Management System</span>
           </div>
           <div className="flex items-center gap-5">
             <button
